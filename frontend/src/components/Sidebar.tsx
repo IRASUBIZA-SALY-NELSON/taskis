@@ -242,10 +242,7 @@ export default function Sidebar({ user, activeChannel, setActiveChannel, isOpen,
       <aside className={`w-[264px] flex-none flex flex-col h-full bg-surface border-r border-border fixed lg:static inset-y-0 left-0 z-40 transition-transform duration-200 ${isOpen ? 'translate-x-0' : '-translate-x-full lg:hidden'}`}>
       {/* header */}
       <div className="flex items-center gap-[9px] px-4 pt-4 pb-[13px] border-b border-border">
-        <span className="tk-mark" style={{ width: 26, height: 26, borderRadius: 8 }}>
-          <i style={{ width: 6, height: 6 }} />
-          <b style={{ width: 2, height: 4 }} />
-        </span>
+        <img src="/logo.svg" alt="" width={26} height={26} className="flex-none" style={{ borderRadius: 8 }} />
         <span className="serif flex-1 text-[17px] font-semibold text-t1">Taskis</span>
         <Lock className="w-[11px] h-[11px] text-t3" />
       </div>

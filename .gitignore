@@ -5,3 +5,6 @@ node_modules/
 .env
 .next/
 .local-test/
+
+# MongoDB Atlas credential downloads
+atlas-credentials*.env

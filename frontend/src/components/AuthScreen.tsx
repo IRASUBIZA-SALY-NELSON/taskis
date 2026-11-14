@@ -165,10 +165,7 @@ export default function AuthScreen() {
 
       {/* lockup */}
       <div className="flex items-center justify-center gap-2.5 mb-[26px]">
-        <span className="tk-mark" style={{ width: 30, height: 30, borderRadius: 9 }}>
-          <i style={{ width: 7, height: 7 }} />
-          <b style={{ width: 2.5, height: 5 }} />
-        </span>
+        <img src="/logo.svg" alt="" width={30} height={30} className="flex-none" style={{ borderRadius: 9 }} />
         <span className="serif text-[21px] font-semibold text-t1">Taskis</span>
       </div>
 

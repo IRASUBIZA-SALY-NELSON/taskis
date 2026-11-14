@@ -469,29 +469,6 @@ svg.lucide {
   box-shadow: var(--shadow-sm);
 }
 
-/* The Taskis "signal" mark */
-.tk-mark {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5px;
-  background: var(--surface-3);
-  border: 1px solid var(--border-strong);
-  box-shadow: var(--edge-hi);
-  flex: none;
-}
-.tk-mark > i {
-  display: block;
-  border-radius: 50%;
-  background: var(--accent);
-}
-.tk-mark > b {
-  display: block;
-  border-radius: 0 0 2px 2px;
-  background: var(--accent);
-}
-
 /* ---- motion ---- */
 @keyframes tk-spin {
   to { transform: rotate(360deg); }

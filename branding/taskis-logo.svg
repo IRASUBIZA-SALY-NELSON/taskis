@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="920" y2="980" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b5bf0"/>
+      <stop offset="0.55" stop-color="#7a3df0"/>
+      <stop offset="1" stop-color="#0fb5d6"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <polyline points="392,488 476,578 640,400" fill="none" stroke="#000" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="800" cy="256" r="112" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#shine)"/>
+  <path mask="url(#cut)" fill="#fff" d="M382 236 H642 A170 170 0 0 1 812 406 V534 A170 170 0 0 1 642 704 H548 C486 764 392 812 322 846 Q292 858 290 826 L297 681 A170 170 0 0 1 212 534 V406 A170 170 0 0 1 382 236 Z"/>
+  <circle cx="800" cy="256" r="74" fill="#ffc83d"/>
+</svg>
